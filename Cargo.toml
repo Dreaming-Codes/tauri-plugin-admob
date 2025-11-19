@@ -1,4 +1,4 @@
- [package]
+[package]
 name = "tauri-plugin-admob"
 version = "0.0.4"
 authors = [ "You" ]
@@ -16,3 +16,4 @@ thiserror = "2"
 
 [build-dependencies]
 tauri-plugin = { version = "2.1.0", features = ["build"] }
+tauri-build = "2.5.1"
